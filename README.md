@@ -10,9 +10,9 @@ WhatsApp's built-in stats show almost nothing useful. This tool turns a raw `.tx
 
 ---
 
-## Screenshot
+## Demo
 
-> *Screenshot placeholder — upload panel on the left, stats dashboard on the right*
+![WhatsApp Chat Analyser — upload, stats, word cloud, emoji charts](assets/demo.gif)
 
 ---
 
